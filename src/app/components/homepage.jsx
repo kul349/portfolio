@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import React from "react";
 import { useState } from "react";
 import Link from "next/link";
@@ -6,7 +6,16 @@ import { HiMenu, HiX } from "react-icons/hi";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { Typewriter } from "react-simple-typewriter";
-import { Mail, Phone, MapPin, Linkedin, Globe ,Instagram,Github, icons } from "lucide-react";
+import {
+  Mail,
+  Phone,
+  MapPin,
+  Linkedin,
+  Globe,
+  Instagram,
+  Github,
+  icons,
+} from "lucide-react";
 import { FaNodeJs, FaReact, FaHtml5, FaCss3Alt, FaJs } from "react-icons/fa";
 import {
   SiMongodb,
@@ -20,6 +29,19 @@ import {
 
 function Homepage() {
   const experiences = [
+    {
+      role: "Team Lead",
+      company: "HimalayaNeotech",
+      duration: "April 2026 - July 2026",
+      location: "Kathmandu, Nepal",
+      points: [
+        "Led a development team in building and delivering client projects on time.",
+        "Developed the company website (himalayaneotech.com) using Next.js and Tailwind CSS.",
+        "Built RMS, a SaaS-based Restaurant Management System (himalayaneotech.com.np) using Vite, Tailwind CSS, Node.js, Express, and PostgreSQL.",
+        "Managed project architecture, code reviews, and ensured code quality across the team.",
+        "Collaborated with cross-functional teams to gather requirements and deliver scalable solutions.",
+      ],
+    },
     {
       role: "Retainer Full Stack Developer",
       company: "MNS Credit Management Group",
@@ -82,11 +104,25 @@ function Homepage() {
   ];
   const projects = [
     {
+      title: "HimalayaNeotech Website",
+      image: "/project/companyimg.png",
+      tech: "Next.js, Tailwind CSS",
+      github: "#",
+      live: "https://himalayaneotech.com",
+    },
+    {
+      title: "RMS - Restaurant Management System",
+      image: "/project/companyproject.jpeg",
+      tech: "Vite, Tailwind CSS, Node.js, Express, PostgreSQL",
+      github: "#",
+      live: "https://himalayaneotech.com.np",
+    },
+    {
       title: "Techno Nepal",
       image: "/project/project1.png",
       tech: "Next.js, Node.js, Tailwindcss",
       github: "#",
-      live: "https://controlapex.vercel.app/",
+      live: "https://nomoneypayment.vercel.app/",
     },
     {
       title: "Doctor Appointment System",
@@ -188,61 +224,61 @@ function Homepage() {
     },
   ];
 
-    const socialMedia = [
-      {
-        id: 1,
-        url: "www.linkedin.com/in/kul-karki-2998b3282",
-        name: "Linkdin",
-        icon: <Linkedin/>,
-      },
-      {
-        id: 2,
-        url: "https://github.com/kul349",
-        name: "github",
-        icon: <Github/>,
-      },
-      {
-        id: 3,
-        url: "https://www.instagram.com/prakashkarki28/",
-        name: "Instagram",
-        icon: <Instagram/>,
-      },
-    ];
-    
-const contacts = [
-  {
-    label: "Email",
-    value: "karkikulbahadur344@gmail.com",
-    link: "mailto:karkikulbahadur344@gmail.com",
-    icon: <Mail className="w-5 h-5 text-yellow-500" />,
-  },
-  {
-    label: "Phone",
-    value: "+977 9824715648",
-    link: "tel:+9779824715648",
-    icon: <Phone className="w-5 h-5 text-yellow-500" />,
-  },
-  {
-    label: "Location",
-    value: "Kathmandu, Nepal",
-    icon: <MapPin className="w-5 h-5 text-yellow-500" />,
-  },
-  {
-    label: "LinkedIn",
-    value: "linkedin.com/in/kul-karki-2998b3282",
-    link: "https://www.linkedin.com/in/kul-karki-2998b3282",
-    icon: <Linkedin className="w-5 h-5 text-yellow-500" />,
-  },
-  {
-    label: "Portfolio",
-    value: "portfolio-kul-bahadur-karki.vercel.app",
-    link: "https://portfolio-kul-bahadur-karki.vercel.app",
-    icon: <Globe className="w-5 h-5 text-yellow-500" />,
-  },
-];
-const [menuOpen, setMenuOpen] = useState(false);
+  const socialMedia = [
+    {
+      id: 1,
+      url: "www.linkedin.com/in/kul-karki-2998b3282",
+      name: "Linkdin",
+      icon: <Linkedin />,
+    },
+    {
+      id: 2,
+      url: "https://github.com/kul349",
+      name: "github",
+      icon: <Github />,
+    },
+    {
+      id: 3,
+      url: "https://www.instagram.com/prakashkarki28/",
+      name: "Instagram",
+      icon: <Instagram />,
+    },
+  ];
 
-const toggleMenu = () => setMenuOpen(!menuOpen);
+  const contacts = [
+    {
+      label: "Email",
+      value: "karkikulbahadur344@gmail.com",
+      link: "mailto:karkikulbahadur344@gmail.com",
+      icon: <Mail className="w-5 h-5 text-yellow-500" />,
+    },
+    {
+      label: "Phone",
+      value: "+977 9824715648",
+      link: "tel:+9779824715648",
+      icon: <Phone className="w-5 h-5 text-yellow-500" />,
+    },
+    {
+      label: "Location",
+      value: "Kathmandu, Nepal",
+      icon: <MapPin className="w-5 h-5 text-yellow-500" />,
+    },
+    {
+      label: "LinkedIn",
+      value: "linkedin.com/in/kul-karki-2998b3282",
+      link: "https://www.linkedin.com/in/kul-karki-2998b3282",
+      icon: <Linkedin className="w-5 h-5 text-yellow-500" />,
+    },
+    {
+      label: "Portfolio",
+      value: "portfolio-kul-bahadur-karki.vercel.app",
+      link: "https://portfolio-kul-bahadur-karki.vercel.app",
+      icon: <Globe className="w-5 h-5 text-yellow-500" />,
+    },
+  ];
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const toggleMenu = () => setMenuOpen(!menuOpen);
   return (
     <main className="w-full overflow-hidden">
       {/* Header */}
@@ -432,16 +468,19 @@ const toggleMenu = () => setMenuOpen(!menuOpen);
             <p>
               I have hands-on experience working with both frontend and backend
               technologies, including developing APIs, integrating third-party
-              services, and designing databases for robust systems. During my
-              time at MNS Credit Management Group, I contributed to backend
+              services, and designing databases for robust systems. As a Team
+              Lead at HimalayaNeotech, I led development of the company website
+              and built RMS, a SaaS-based Restaurant Management System. During
+              my time at MNS Credit Management Group, I contributed to backend
               development, API design, and live production deployments, gaining
               valuable real-world exposure to professional web development
               practices.
             </p>
 
             <p>
-              In my personal projects, I have built applications like PhysioTest
-              LMS and Doctor Appointment Management systems, focusing on
+              In my projects, I have built applications like HimalayaNeotech's
+              company website and RMS (Restaurant Management System), PhysioTest
+              LMS, and Doctor Appointment Management systems, focusing on
               scalable architectures, efficient data handling, and smooth user
               interfaces. I am committed to continuously learning, improving my
               skills, and delivering high-quality web solutions that make an
