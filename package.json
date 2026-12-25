@@ -19,11 +19,9 @@
     "react-simple-typewriter": "^5.0.1"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "^1.20.2",
     "@tailwindcss/postcss": "^4",
     "eslint": "^9",
     "eslint-config-next": "16.3.1",
-    "tailwindcss": "^4",
-    "wrangler": "^4.86.0"
+    "tailwindcss": "^4"
   }
 }
